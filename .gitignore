@@ -1,0 +1,15 @@
+# Your data never goes in the repo
+out/
+sample/
+exports/
+data/
+Takeout/
+takeout*/
+*.zip
+conversations*.json
+MyActivity.json
+*.csv
+
+__pycache__/
+*.pyc
+.DS_Store
