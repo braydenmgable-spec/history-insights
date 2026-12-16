@@ -13,3 +13,6 @@ MyActivity.json
 __pycache__/
 *.pyc
 .DS_Store
+
+# Your personal settings and topic rules
+config_local.py

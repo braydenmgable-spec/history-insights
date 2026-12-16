@@ -13,6 +13,7 @@ Everything runs locally with the Python standard library. Nothing is sent anywhe
 ## What you get
 
 - **`score.py`**: a ranking of your topics by durability, plus when each one started, peaked and went quiet. By default it shows only topics relevant to a direction in life. `--all` adds leisure topics (clothes, cooking, movies…) and past bursts (interests that have faded).
+- **`audit.py`**: how well the topic rules fit your history, and where to fix them (see [PERSONALIZE.md](PERSONALIZE.md)).
 - **`patterns.py`**: the less obvious stuff:
   - questions you typed on many different days
   - gaps in your history
@@ -49,9 +50,13 @@ python3 -I score.py out
 python3 -I patterns.py out
 ```
 
-Then open `config.py`:
-- Set `TIMEZONE`.
-- **Tune the topic rules to your own life.** The defaults are deliberately generic. Add the words, brands and names you actually search for; that's where most of the accuracy comes from.
+Then make it yours: copy `config.py` to `config_local.py` (git-ignored, so it stays private), set `TIMEZONE`, and tune the topic rules to your own life. The defaults are deliberately generic; most of the accuracy comes from adding the words, brands and names you actually search for.
+
+**[PERSONALIZE.md](PERSONALIZE.md)** walks through it step by step, and `audit.py` shows which keywords drive each topic, what's still unlabelled, and a sample of labels to check by hand:
+
+```bash
+python3 -I audit.py out
+```
 
 ## How it works
 

@@ -68,3 +68,10 @@ TOPICS = [
 
 # A query counts as "doing" (planning or acting) rather than reading about something if it matches this
 DOING = r"how (do|to|should|can|much|long|many) |\bcost|\bprice|\bbuy\b|for sale|\bstart|set ?up|\bsell|\bbuild|\bmake\b|\bplan\b|calculator|\bvs\.?\b|review|apply|requirements|tutorial|step.by.step|beginner|\bguide\b|\bshould i\b|\bcan i\b"
+
+# Your own version: copy this file to config_local.py and edit that copy. Anything defined there replaces
+# the settings above. config_local.py is in .gitignore, so your personal topics never get uploaded.
+try:
+    from config_local import *  # noqa: F401,F403
+except ImportError:
+    pass
